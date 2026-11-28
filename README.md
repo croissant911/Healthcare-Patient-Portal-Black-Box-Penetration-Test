@@ -2,7 +2,7 @@
 
 A full black-box penetration testing engagement against a patient/staff healthcare portal, completed as part of the **Networkwalks** practical pentesting program (Week 4 project). Conducted in an isolated training environment under written authorisation.
 
-> **Note:** This repo contains a sanitised, portfolio-safe version of the report. The target domain, client name, session tokens, passwords, and all patient/staff personal data have been redacted or replaced with placeholders. See [`Pentest_Report_PUBLIC.docx`](./Pentest_Report_PUBLIC.docx) for the full write-up.
+> **Note:** This repo contains a sanitised, portfolio-safe version of the report. The target domain, client name, session tokens, passwords, and all patient/staff personal data have been redacted or replaced with placeholders. See [`Pentest Report PUBLIC.docx`](./Pentest Report PUBLIC.docx) for the full write-up.
 
 ---
 
@@ -51,7 +51,7 @@ Simulate a real-world black-box attacker against a hospital's public-facing web 
 
 The complete report — Executive Summary, Scope & Methodology, Findings with proof-of-concept, Risk Ratings, and Remediation Recommendations — is included in this repo:
 
-➡️ [`Pentest_Report_PUBLIC.docx`](./Pentest_Report_PUBLIC.docx)
+➡️ [`Pentest Report PUBLIC.docx`](./Pentest Report PUBLIC.docx)
 
 ## ⚠️ Disclaimer
 
